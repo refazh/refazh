@@ -13,21 +13,28 @@ Most of my learning comes from experimenting, exploring new ideas, and creating 
 
 ### My toolbox
 
-**Languages & Web Development**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,py,php,java" />
-
-**Frameworks & Platforms**
-
-<img src="https://skillicons.dev/icons?i=laravel,jquery,androidstudio" />
-
-**Database & Backend**
-
-<img src="https://skillicons.dev/icons?i=mysql,firebase,supabase" />
-
-**Design & Development Tools**
-
-<img src="https://skillicons.dev/icons?i=figma,vscode,git,github,vercel" />
+<table>
+  <tr>
+    <td>
+      <b>Languages</b><br><br>
+      <img src="https://skillicons.dev/icons?i=html,css,js,py,php,java" />
+    </td>
+    <td>
+      <b>Frameworks & Platforms</b><br><br>
+      <img src="https://skillicons.dev/icons?i=laravel,jquery,androidstudio" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Database & Backend</b><br><br>
+      <img src="https://skillicons.dev/icons?i=mysql,firebase,supabase" />
+    </td>
+    <td>
+      <b>Development & Design</b><br><br>
+      <img src="https://skillicons.dev/icons?i=figma,vscode,git,github,vercel,arduino" />
+    </td>
+  </tr>
+</table>
 
 ### Let's connect!
 
