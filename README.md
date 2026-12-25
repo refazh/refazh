@@ -1,7 +1,7 @@
 
 # Hey, I'm Refa! ✦
 
-<img align="right" width="320" alt="Pixel cat coding" src="https://github.com/user-attachments/assets/2ef19d7f-f55c-4800-a785-3c861f93485b" />
+<img align="right" width="320" alt="Pixel cat coding" src="https://github.com/user-attachments/assets/def4999d-0f94-4a61-9822-bc5bd56a0ca1" />
 
 **Information Systems Student | Software Development, UI/UX & Systems Analysis**
 
