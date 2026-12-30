@@ -49,6 +49,3 @@ Most of my learning comes from experimenting, exploring new ideas, and creating 
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/refazh/refazh/output/pacman-contribution-graph.svg">
 </picture>
 
-<p align="center">
-  <i>Building things I wish existed. ♡</i>
-</p>
